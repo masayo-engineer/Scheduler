@@ -1,0 +1,26 @@
+{
+  "name": "音声タスク登録",
+  "short_name": "VoiceTask",
+  "description": "音声でGoogleカレンダーにタスクを追加",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "orientation": "portrait",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230d1117'/%3E%3Ccircle cx='96' cy='80' r='28' fill='%23f0b450'/%3E%3Crect x='80' y='104' width='32' height='24' rx='4' fill='%23f0b450'/%3E%3Crect x='88' y='128' width='16' height='16' fill='%23f0b450'/%3E%3Crect x='72' y='142' width='48' height='8' rx='4' fill='%23f0b450'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='80' fill='%230d1117'/%3E%3Ccircle cx='256' cy='210' r='72' fill='%23f0b450'/%3E%3Crect x='212' y='274' width='88' height='64' rx='10' fill='%23f0b450'/%3E%3Crect x='234' y='338' width='44' height='44' fill='%23f0b450'/%3E%3Crect x='192' y='378' width='128' height='22' rx='11' fill='%23f0b450'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"]
+}
