@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- 背景 -->
+  <rect width="512" height="512" rx="100" fill="#000000"/>
+
+  <!-- ── カレンダー外枠（ドット） ── -->
+  <!-- 上辺 -->
+  <circle cx="112" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="144" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="176" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="208" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="240" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="272" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="304" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="336" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="368" cy="138" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="138" r="11" fill="#ffffff"/>
+
+  <!-- 下辺 -->
+  <circle cx="112" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="144" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="176" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="208" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="240" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="272" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="304" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="336" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="368" cy="394" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="394" r="11" fill="#ffffff"/>
+
+  <!-- 左辺 -->
+  <circle cx="112" cy="170" r="11" fill="#ffffff"/>
+  <circle cx="112" cy="202" r="11" fill="#ffffff"/>
+  <circle cx="112" cy="234" r="11" fill="#ffffff"/>
+  <circle cx="112" cy="266" r="11" fill="#ffffff"/>
+  <circle cx="112" cy="298" r="11" fill="#ffffff"/>
+  <circle cx="112" cy="330" r="11" fill="#ffffff"/>
+  <circle cx="112" cy="362" r="11" fill="#ffffff"/>
+
+  <!-- 右辺 -->
+  <circle cx="400" cy="170" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="202" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="234" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="266" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="298" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="330" r="11" fill="#ffffff"/>
+  <circle cx="400" cy="362" r="11" fill="#ffffff"/>
+
+  <!-- ── ヘッダー区切り（ドット列） ── -->
+  <circle cx="144" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="176" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="208" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="240" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="272" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="304" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="336" cy="192" r="8" fill="#ffffff"/>
+  <circle cx="368" cy="192" r="8" fill="#ffffff"/>
+
+  <!-- ── リング ── -->
+  <circle cx="202" cy="116" r="14" fill="none" stroke="#ffffff" stroke-width="8"/>
+  <circle cx="310" cy="116" r="14" fill="none" stroke="#ffffff" stroke-width="8"/>
+
+  <!-- ── 日付ドットグリッド 3×3 ── -->
+  <!-- 行1: y=248 -->
+  <circle cx="192" cy="248" r="12" fill="#ffffff" opacity="0.45"/>
+  <circle cx="256" cy="248" r="12" fill="#ffffff" opacity="0.45"/>
+  <circle cx="320" cy="248" r="12" fill="#ffffff" opacity="0.45"/>
+
+  <!-- 行2: y=298 -->
+  <circle cx="192" cy="298" r="12" fill="#ffffff" opacity="0.45"/>
+  <circle cx="256" cy="298" r="12" fill="#ffffff" opacity="0.45"/>
+  <circle cx="320" cy="298" r="12" fill="#ffffff" opacity="0.45"/>
+
+  <!-- 行3: y=348 -->
+  <circle cx="192" cy="348" r="12" fill="#ffffff" opacity="0.45"/>
+  <circle cx="256" cy="348" r="12" fill="#ffffff" opacity="0.45"/>
+
+  <!-- ── プラスボタン（右下強調） ── -->
+  <circle cx="320" cy="348" r="38" fill="#ffffff"/>
+  <rect x="306" y="342" width="28" height="12" rx="6" fill="#000000"/>
+  <rect x="314" y="326" width="12" height="44" rx="6" fill="#000000"/>
+</svg>
